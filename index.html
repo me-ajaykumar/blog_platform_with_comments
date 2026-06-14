@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Blog Platform</h1>
+
+<div id="loginBox">
+<input type="text" id="username" placeholder="Enter Username">
+<button onclick="login()">Login</button>
+</div>
+
+<div id="blogSection" style="display:none;">
+
+<h3 id="welcome"></h3>
+
+<input type="text" id="title" placeholder="Blog Title">
+
+<textarea id="content"
+placeholder="Write your blog here...">
+</textarea>
+
+<button onclick="addPost()">Publish Post</button>
+
+<div id="posts"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
